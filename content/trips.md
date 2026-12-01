@@ -1,6 +1,6 @@
 ---
 title: Trips
-date: 2026-09-25T01:50:28+00:00
+date: 2026-12-01T01:50:28+00:00
 author: Jorge Cortell
 comments: false     # set false to hide Disqus comments
 share: false        # set false to share buttons, menu "main" set to "main" to add this content to the main menu
@@ -8,6 +8,19 @@ share: false        # set false to share buttons, menu "main" set to "main" to a
 Here are my **upcoming** trips and speaking engagements (your can see my previous trips and lectures below).
 
 **Bold** = confirmed; otherwise = tentative:
+
+**2026**
+
+* **07-10/12/26, Seoul (South Korea)**, Business trip 
+* **21-29/12/26, Valencia (Spain)**, Personal trip
+
+
+**PREVIOUS:**
+
+<div style="text-align: center;">
+  <img src="https://chart.apis.google.com/chart?cht=t&chs=440x220&chco=ffffff,3399ff,3399ff&chf=bg,s,eaf7fe&chtm=world&chld=ALADAQAGARAWAUATBDBEBMBRBGKHCACLCNCOHRCZDKDMDOECEEFIFRDEGRVAHKHUISINIDIEITJPKRLVLILTLUMYMTMXMCMENLNZNOPAPYPEPLPTPRRORUKNLCVCSMSTRSSGSKSIESSECHTHTNTRAEGBUSUYVEVN&chd=s:00000000000000000000000000000000000000000000000000000000000000000000000000000000" alt="Made with BigHugeLabs.com">
+</div>
+https://www.jetlovers.com/flights/map/?w=1000&h=700&uid=11060
 
 **2026**
 
@@ -20,17 +33,6 @@ Here are my **upcoming** trips and speaking engagements (your can see my previou
 * **06/11/26, Zurich (Switzerland)**, Personal trip
 * **07-08/11/26, Berlin (Germany)**, Business trip to attend [Falling Walls Science Summit](https://falling-walls.com/) as a guest of honor
 * **09/11/26, Frankfurt (Germany)**, Business trip
-
-
-**PREVIOUS:**
-
-<div style="text-align: center;">
-  <img src="https://chart.apis.google.com/chart?cht=t&chs=440x220&chco=ffffff,3399ff,3399ff&chf=bg,s,eaf7fe&chtm=world&chld=ALADAQAGARAWAUATBDBEBMBRBGKHCACLCNCOHRCZDKDMDOECEEFIFRDEGRVAHKHUISINIDIEITJPKRLVLILTLUMYMTMXMCMENLNZNOPAPYPEPLPTPRRORUKNLCVCSMSTRSSGSKSIESSECHTHTNTRAEGBUSUYVEVN&chd=s:00000000000000000000000000000000000000000000000000000000000000000000000000000000" alt="Made with BigHugeLabs.com">
-</div>
-https://www.jetlovers.com/flights/map/?w=1000&h=700&uid=11060
-
-**2026**
-
 * **14-19/08/26, Da Nang, Hue, Hoi An (Vietnam)**, Personal trip 
 * **15-18/07/26, Taipei, Zhubei, and Taichiung (Taiwan)**, Business trip to attend [BioAsia](https://bioasiataiwan.com/)) and PharmaEssentia Innovation Award Gala
 * **01-13/06/26, Madrid and Valencia (Spain)**, Business trip with TECH Tokyo members
