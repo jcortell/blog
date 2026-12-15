@@ -1,6 +1,6 @@
 ---
 title: Trips
-date: 2026-12-01T01:50:28+00:00
+date: 2026-12-15T01:50:28+00:00
 author: Jorge Cortell
 comments: false     # set false to hide Disqus comments
 share: false        # set false to share buttons, menu "main" set to "main" to add this content to the main menu
@@ -11,7 +11,6 @@ Here are my **upcoming** trips and speaking engagements (your can see my previou
 
 **2026**
 
-* **07-10/12/26, Seoul (South Korea)**, Business trip 
 * **21-29/12/26, Valencia (Spain)**, Personal trip
 
 
@@ -24,6 +23,7 @@ https://www.jetlovers.com/flights/map/?w=1000&h=700&uid=11060
 
 **2026**
 
+* **07-10/12/26, Seoul (South Korea)**, Business trip (to introduce [TECH Korea](https://tech-korea.org/). 
 * **29-09/05-10/26, Cambridge, MA (USA)**, Business trip 
 * **13-16/10/26, Mexico City, Monterrey (Mexico)**, Business trip 
 * **16-19/10/26, Bogota (Colombia)**, Business trip 
